@@ -14,6 +14,7 @@ More flexible than GitHub stars: every entry can carry a note and a status.
 | [dev-tools](dev-tools.md) | Developer tools and infrastructure |
 | [tts](tts.md) | Text-to-speech models and tools |
 | [run-anything](run-anything.md) | Running software where it wasn't meant to run (also see [awesome-run-anything-anywhere](https://github.com/devinhurry/awesome-run-anything-anywhere)) |
+| [designs](designs.md) | Design resources and inspiration |
 | [misc](misc.md) | Everything else |
 
 ## Entry format
